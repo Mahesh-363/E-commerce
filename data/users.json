@@ -1,0 +1,32 @@
+{
+  "validUser": {
+    "name": "QA Tester",
+    "email": "qatester_demo_ae@example.com",
+    "password": "Password123!",
+    "title": "Mr",
+    "day": "15",
+    "month": "6",
+    "year": "1995",
+    "firstName": "QA",
+    "lastName": "Tester",
+    "company": "Automation Inc",
+    "address1": "123 Quality Assurance Way",
+    "address2": "Suite 404",
+    "country": "United States",
+    "state": "California",
+    "city": "San Francisco",
+    "zipcode": "94105",
+    "mobileNumber": "+14155552671"
+  },
+  "invalidUser": {
+    "email": "nonexistent_user_999@testdomain.com",
+    "password": "WrongPassword999!"
+  },
+  "paymentInfo": {
+    "nameOnCard": "QA Tester",
+    "cardNumber": "4111111111111111",
+    "cvc": "311",
+    "expiryMonth": "12",
+    "expiryYear": "2028"
+  }
+}

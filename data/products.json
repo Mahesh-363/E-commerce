@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "searchTerm": "Tshirt",
+    "category": "Men > Tshirts",
+    "minExpectedCount": 1,
+    "expectedProductKeyword": "Tshirt"
+  },
+  {
+    "id": 2,
+    "searchTerm": "Dress",
+    "category": "Women > Dress",
+    "minExpectedCount": 1,
+    "expectedProductKeyword": "Dress"
+  },
+  {
+    "id": 3,
+    "searchTerm": "Jeans",
+    "category": "Men > Jeans",
+    "minExpectedCount": 1,
+    "expectedProductKeyword": "Jeans"
+  }
+]
